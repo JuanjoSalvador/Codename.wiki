@@ -7,3 +7,4 @@
 * [Windows install guide (without JVM)](#)
 * [Contrib guide](#)
 * [Suggested IDE](#)
+* [Known issues and more](https://github.com/JuanjoSalvador/Codename/issues/)
